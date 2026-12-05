@@ -54,7 +54,7 @@ A group capstone (Nexith AI Academy) for a fictional real estate agency: four co
 
 ![Dashboard preview](https://raw.githubusercontent.com/Zhakingg/crestfield-real-estate-automation/main/assets/screenshots/dashboard-overview.png)
 
-[View the project](https://github.com/Zhakingg/crestfield-real-estate-automation) · [How the workflows work](https://github.com/Zhakingg/crestfield-real-estate-automation/blob/main/documentation/WORKFLOWS.md) · [Proof it works](https://github.com/Zhakingg/crestfield-real-estate-automation#proof-it-works)
+[View the project](https://github.com/Zhakingg/crestfield-real-estate-automation) · [Live website](https://zhakingg.github.io/crestfield-real-estate-automation/) · [Live dashboard](https://zhakingg.github.io/crestfield-real-estate-automation/dashboard.html) · [How the workflows work](https://github.com/Zhakingg/crestfield-real-estate-automation/blob/main/documentation/WORKFLOWS.md) · [Proof it works](https://github.com/Zhakingg/crestfield-real-estate-automation#proof-it-works)
 
 ### ⭐ [Global Electronics – Power BI Sales Dashboard](https://github.com/Zhakingg/global-electronics-powerbi)
 
