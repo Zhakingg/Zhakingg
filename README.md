@@ -29,6 +29,8 @@ I turn raw data into clear answers. I enjoy investigating problems, finding patt
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-developing-3776AB?logo=python&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-automation-EA4B71?logo=n8n&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-Sheets_%7C_Gmail_%7C_Calendar-4285F4?logo=google&logoColor=white)
 
 | Area | Tools |
 |---|---|
@@ -36,10 +38,23 @@ I turn raw data into clear answers. I enjoy investigating problems, finding patt
 | **Data visualization** | Power BI (Power Query, DAX), Tableau |
 | **Programming** | Python (developing proficiency) |
 | **Databases** | SQL, Microsoft SQL Server |
+| **Automation & AI** | n8n workflows, Google Sheets/Gmail/Calendar APIs, Gemini AI extraction, webhooks |
+| **Web** | HTML, CSS, JavaScript (websites and dashboards) |
 
 ---
 
 ## 📊 Portfolio Projects
+
+### ⭐ [Crestfield Properties – Real Estate Enquiry-to-Inspection Automation (n8n)](https://github.com/Zhakingg/crestfield-real-estate-automation)
+
+A group capstone (Nexith AI Academy) for a fictional real estate agency: four connected n8n workflows, a customer website and a live manager dashboard. Every enquiry is captured, answered, assigned, matched to homes, booked for a viewing and followed up, with an agent approving every shortlist and viewing.
+
+- **Skills shown:** n8n workflow design (webhooks, Gmail triggers, schedules, approval waits), Google Sheets as a data register, Gemini AI extraction with retry and fallback, JavaScript business logic (validation, de-duplication, lead scoring, agent assignment, clash detection), HTML/CSS/JS website and SVG dashboard
+- **Result:** tested end to end with real emails, from instant acknowledgement and agent approval to clash prevention, confirmation and day-before reminders
+
+![Dashboard preview](https://raw.githubusercontent.com/Zhakingg/crestfield-real-estate-automation/main/assets/screenshots/dashboard-overview.png)
+
+[View the project](https://github.com/Zhakingg/crestfield-real-estate-automation) · [How the workflows work](https://github.com/Zhakingg/crestfield-real-estate-automation/blob/main/documentation/WORKFLOWS.md) · [Proof it works](https://github.com/Zhakingg/crestfield-real-estate-automation#proof-it-works)
 
 ### ⭐ [Global Electronics – Power BI Sales Dashboard](https://github.com/Zhakingg/global-electronics-powerbi)
 
